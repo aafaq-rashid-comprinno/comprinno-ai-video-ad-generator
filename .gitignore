@@ -1,0 +1,69 @@
+# -----------------------
+# Python-related ignores
+# -----------------------
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.pdb
+*.egg-info/
+*.egg
+*.log
+
+# -----------------------
+# Environment / secrets
+# -----------------------
+.env
+*.env
+*.env.*
+.envrc
+
+# -----------------------
+# System / IDE files
+# -----------------------
+.DS_Store
+.idea/
+.vscode/
+*.swp
+*.swo
+*.bak
+*.tmp
+
+# -----------------------
+# Docker
+# -----------------------
+*.tar
+*.bak
+docker-compose.override.yml
+
+# -----------------------
+# Terraform
+# -----------------------
+*.tfstate
+*.tfstate.*
+crash.log
+.terraform/
+.terraform.lock.hcl
+
+# -----------------------
+# Node / UI (if any)
+# -----------------------
+node_modules/
+dist/
+build/
+
+# -----------------------
+# Local scripts / temp
+# -----------------------
+*.sh~
+*.retry
+*.out
+
+# -----------------------
+# Ignore hidden dotfiles (except .gitignore)
+# -----------------------
+.*
+!.gitignore
+!.gitattributes
+!.github/
+
